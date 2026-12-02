@@ -1,0 +1,77 @@
+.petugas-shell { --admin-page: #faf9fa; }
+.petugas-shell .admin-sidebar { background: #2e1727; }
+.petugas-shell .admin-workspace-tag { color: #f5eaf0; }
+.petugas-shell .admin-page-heading { align-items: flex-start; }
+.petugas-kpi-grid { margin-bottom: 14px; gap: 10px; }
+.petugas-kpi-grid .admin-stat-card { min-height: 96px; padding: 12px 14px; }
+.petugas-kpi-grid .admin-stat-card strong { font-size: 19px; }
+.admin-row-link { min-height: var(--control-h); padding: 0 12px; display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--admin-line); border-radius: var(--radius); background: #fff; color: #74485f; font-family: var(--font-sans); font-size: var(--fs-base); font-weight: var(--fw-semibold); cursor: pointer; }
+.admin-row-link:hover { border-color: #c7aab9; background: #fcf9fb; }
+.petugas-filters { margin-bottom: 14px; padding: 12px 14px; display: grid; grid-template-columns: minmax(180px, 1.4fr) minmax(130px, .7fr) minmax(130px, .7fr) minmax(150px, .8fr); align-items: end; gap: 10px; }
+.petugas-filters > label, .petugas-form label { display: grid; gap: 5px; color: #493a44; font-size: var(--fs-base); font-weight: 600; }
+.petugas-filters > label.petugas-search-label { display: grid; gap: 5px; color: #493a44; font-size: var(--fs-base); font-weight: 600; }
+.petugas-search-control { min-width: 0; height: var(--control-h); padding: 0 11px; display: flex; align-items: center; gap: 9px; border: 1px solid var(--admin-line); border-radius: var(--radius); background: #fff; color: #8d8189; }
+.petugas-search-control:focus-within { border-color: #a06a83; box-shadow: 0 0 0 3px #a06a831c; }
+.petugas-filters .petugas-search-control input { flex: 1; width: auto; height: 100%; padding: 0; border: 0; border-radius: 0; outline: none; background: transparent; box-shadow: none !important; }
+.petugas-filters .petugas-search-control input:focus { border: 0; box-shadow: none !important; }
+.petugas-search-clear { width: 22px; height: 22px; display: grid; place-items: center; border: 0; border-radius: 5px; background: #f2edf0; color: #7b6874; cursor: pointer; }
+.petugas-search-clear:hover { background: #e8dde4; color: #5f4757; }
+.petugas-filters input, .petugas-filters select, .petugas-form input, .petugas-form select { width: 100%; min-width: 0; height: var(--control-h); padding: 0 12px; border: 1px solid var(--admin-line); border-radius: var(--radius); outline: none; background: #fff; color: #493a44; font-family: var(--font-sans); font-size: var(--fs-base); font-weight: var(--fw-medium); }
+.petugas-filters :is(input, select):focus, .petugas-form :is(input, select):focus { border-color: #a06a83; box-shadow: 0 0 0 3px #a06a831c; }
+.petugas-table { min-width: 680px; }
+.petugas-table th, .petugas-table td { padding: 10px 8px; }
+.petugas-table td { vertical-align: middle; }
+.petugas-booking-code { color: #2e1727; font-weight: var(--fw-bold); }
+.petugas-status { display: inline-flex; padding: 5px 9px; border-radius: 999px; background: #f4ead4; color: #88652b; font-size: var(--fs-sm); font-weight: 600; white-space: nowrap; }
+.petugas-status.status-dibayar { background: #eaf2f9; color: #496d89; }
+.petugas-status.status-selesai { background: #edf5ef; color: #4d7658; }
+.petugas-status.status-dibatalkan { background: #f8edf1; color: #92556d; }
+.petugas-detail-grid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(280px, .75fr); align-items: start; gap: 18px; }
+.petugas-detail-list { margin: 0; display: grid; }
+.petugas-detail-list > div { min-height: 54px; padding: 12px 0; display: grid; grid-template-columns: minmax(120px, .7fr) minmax(0, 1.3fr); gap: 16px; border-bottom: 1px solid var(--admin-line-soft); }
+.petugas-detail-list dt { color: #8b7e87; }
+.petugas-detail-list dd { margin: 0; color: #382a34; font-weight: 600; overflow-wrap: anywhere; }
+.petugas-detail-total { margin-top: 16px; padding-top: 16px; display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid var(--admin-line); color: #392634; font-weight: 700; }
+.petugas-detail-total strong { font-size: 20px; }
+.petugas-detail-code { margin: 13px 0 2px; color: #2e1727; font-size: 22px; }
+.petugas-action-panel { margin-top: 16px; }
+.petugas-action-buttons { display: grid; gap: 10px; }
+.petugas-action-buttons > button { width: 100%; }
+.petugas-action-buttons .danger-outline { border-color: #e2b8c8; color: #9b4767; }
+.petugas-action-buttons .danger-outline:hover { border-color: #d494af; background: #fdf4f8; }
+.petugas-receipt-action { margin-top: 18px; padding-top: 18px; display: grid; gap: 10px; border-top: 1px solid var(--admin-line-soft); }
+.petugas-receipt-action > strong { color: #4b3b46; font-size: var(--fs-base); font-weight: var(--fw-semibold); }
+.petugas-receipt-action > button { width: 100%; }
+.petugas-receipt-action > small { color: #827680; font-size: var(--fs-sm); line-height: 1.6; }
+.petugas-create-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(280px, .7fr); align-items: start; gap: 18px; }
+.petugas-form { display: grid; gap: 16px; }
+.petugas-time-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.petugas-booked-list { padding: 12px 14px; border-radius: var(--radius); background: #f8f5f7; color: #5f515b; }
+.petugas-booked-list > strong { display: block; margin-bottom: 8px; }
+.petugas-summary-list { margin: 0 0 16px; }
+.petugas-summary-list > div { padding: 12px 0; display: grid; grid-template-columns: 105px minmax(0, 1fr); gap: 12px; border-bottom: 1px solid var(--admin-line-soft); }
+.petugas-summary-list dt { color: #8b7e87; }
+.petugas-summary-list dd { margin: 0; color: #382a34; font-weight: 600; }
+.petugas-form-hint { margin: 0; color: #827680; line-height: 1.7; }
+.petugas-slot-list { margin: 0; padding-left: 24px; color: #655963; line-height: 1.9; }
+.petugas-inline-message { margin: 0; padding: 11px 13px; border-radius: var(--radius); background: #f2f6fa; color: #506b80; }
+.petugas-inline-message.is-error { background: #fff3f6; color: #8d405b; }
+.petugas-confirm-actions { margin-top: 20px; display: flex; justify-content: flex-end; gap: 10px; }
+
+@media (min-width: 901px) and (max-width: 1050px) {
+  .petugas-kpi-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 900px) {
+  .petugas-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .petugas-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .petugas-detail-grid, .petugas-create-grid { grid-template-columns: 1fr; }
+  .petugas-table { min-width: 720px; }
+}
+@media (max-width: 540px) {
+  .petugas-kpi-grid { grid-template-columns: 1fr; }
+  .petugas-filters { grid-template-columns: 1fr; }
+  .petugas-detail-list > div { grid-template-columns: 1fr; gap: 8px; }
+  .petugas-action-buttons > button { flex: 1 1 100%; }
+  .petugas-time-grid { grid-template-columns: 1fr; }
+  .petugas-summary-list > div { grid-template-columns: 1fr; gap: 8px; }
+}

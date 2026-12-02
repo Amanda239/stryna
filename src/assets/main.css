@@ -1,0 +1,20 @@
+@import './base.css';
+
+html,
+body,
+#app {
+  width: 100%;
+  min-height: 100%;
+}
+
+#app {
+  margin: 0;
+  padding: 0;
+  max-width: none;
+}
+
+body {
+  display: block;
+  color: #2e1727;
+  background: #ffffff;
+}
